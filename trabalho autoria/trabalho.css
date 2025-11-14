@@ -1,0 +1,42 @@
+body {
+    background-color: rgb(236, 185, 185);
+  }
+  
+  h1 {
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+  
+  .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(53, 2, 77, 0.2);
+  }
+  
+  @media (min-width: 768px) and (max-width: 1023px) {
+    body {
+      background-color: rgb(126, 101, 101);
+    }
+  
+    header h1 {
+      font-size: 1.8rem;
+    }
+  }
+  
+  @media (max-width: 767px) {
+    body {
+      background-color: rgb(255, 222, 182);
+    }
+  
+    header h1 {
+      font-size: 1.5rem;
+    }
+  
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+  }
